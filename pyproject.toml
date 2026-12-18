@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mistral5-desk"
+version = "5.0.0"
+description = "Desktop MoE router and 1M multimodal context planner for Mistral 5 Flash & Nano"
+requires-python = ">=3.11"
+dependencies = []
